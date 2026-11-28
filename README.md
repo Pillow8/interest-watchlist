@@ -24,7 +24,7 @@
 
 ## 快速开始
 
-1. 浏览[候选追踪清单](assets/candidates.csv)，选择感兴趣的对象。
+1. 浏览[候选追踪清单](CANDIDATES.md)，选择感兴趣的对象。
 2. 下载并填写[个人追踪模板](assets/watchlist-template.xlsx)。
 3. 将填写好的表格与 [SKILL.md](SKILL.md) 一起交给支持联网检索的 AI。
 4. 输入：「按照我的追踪清单，生成本次动态简报。」
