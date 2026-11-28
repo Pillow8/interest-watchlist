@@ -1,0 +1,521 @@
+id,category_id,category,subcategory_id,subcategory,group,coverage_group,name,follow_events,verification_status
+1.1-01,1,音乐与演出,1.1,歌手与乐队,华语流行,domestic_sinophone,周杰伦,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-02,1,音乐与演出,1.1,歌手与乐队,华语流行,domestic_sinophone,陈奕迅,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-03,1,音乐与演出,1.1,歌手与乐队,华语流行,domestic_sinophone,王菲,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-04,1,音乐与演出,1.1,歌手与乐队,华语流行,domestic_sinophone,林俊杰,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-05,1,音乐与演出,1.1,歌手与乐队,华语流行,domestic_sinophone,孙燕姿,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-06,1,音乐与演出,1.1,歌手与乐队,华语实力派及乐队,domestic_sinophone,邓紫棋,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-07,1,音乐与演出,1.1,歌手与乐队,华语实力派及乐队,domestic_sinophone,张学友,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-08,1,音乐与演出,1.1,歌手与乐队,华语实力派及乐队,domestic_sinophone,五月天,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-09,1,音乐与演出,1.1,歌手与乐队,华语实力派及乐队,domestic_sinophone,薛之谦,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-10,1,音乐与演出,1.1,歌手与乐队,华语实力派及乐队,domestic_sinophone,陶喆,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-11,1,音乐与演出,1.1,歌手与乐队,欧美,international,Taylor Swift,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-12,1,音乐与演出,1.1,歌手与乐队,欧美,international,Adele,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-13,1,音乐与演出,1.1,歌手与乐队,欧美,international,Billie Eilish,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-14,1,音乐与演出,1.1,歌手与乐队,欧美,international,Bruno Mars,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-15,1,音乐与演出,1.1,歌手与乐队,欧美,international,Coldplay,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-16,1,音乐与演出,1.1,歌手与乐队,日韩及全球流行,international,BTS,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-17,1,音乐与演出,1.1,歌手与乐队,日韩及全球流行,international,BLACKPINK,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-18,1,音乐与演出,1.1,歌手与乐队,日韩及全球流行,international,IU,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-19,1,音乐与演出,1.1,歌手与乐队,日韩及全球流行,international,米津玄师,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.1-20,1,音乐与演出,1.1,歌手与乐队,日韩及全球流行,international,YOASOBI,新歌、专辑、巡演开票、音乐节阵容、跨界合作,unverified
+1.2-01,1,音乐与演出,1.2,幕后制作与作曲,华语词曲作者,domestic_sinophone,李宗盛,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-02,1,音乐与演出,1.2,幕后制作与作曲,华语词曲作者,domestic_sinophone,方文山,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-03,1,音乐与演出,1.2,幕后制作与作曲,华语词曲作者,domestic_sinophone,林夕,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-04,1,音乐与演出,1.2,幕后制作与作曲,华语词曲作者,domestic_sinophone,黄伟文,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-05,1,音乐与演出,1.2,幕后制作与作曲,华语词曲作者,domestic_sinophone,姚若龙,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-06,1,音乐与演出,1.2,幕后制作与作曲,华语制作与作曲,domestic_sinophone,陈小霞,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-07,1,音乐与演出,1.2,幕后制作与作曲,华语制作与作曲,domestic_sinophone,钟兴民,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-08,1,音乐与演出,1.2,幕后制作与作曲,华语制作与作曲,domestic_sinophone,陈建骐,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-09,1,音乐与演出,1.2,幕后制作与作曲,华语制作与作曲,domestic_sinophone,林迈可,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-10,1,音乐与演出,1.2,幕后制作与作曲,华语制作与作曲,domestic_sinophone,谭盾,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-11,1,音乐与演出,1.2,幕后制作与作曲,欧美影视配乐,international,Hans Zimmer,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-12,1,音乐与演出,1.2,幕后制作与作曲,欧美影视配乐,international,John Williams,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-13,1,音乐与演出,1.2,幕后制作与作曲,欧美影视配乐,international,Ludwig Göransson,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-14,1,音乐与演出,1.2,幕后制作与作曲,欧美影视配乐,international,Alexandre Desplat,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-15,1,音乐与演出,1.2,幕后制作与作曲,欧美影视配乐,international,Michael Giacchino,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-16,1,音乐与演出,1.2,幕后制作与作曲,日韩及国际音乐制作,international,久石让,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-17,1,音乐与演出,1.2,幕后制作与作曲,日韩及国际音乐制作,international,菅野洋子,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-18,1,音乐与演出,1.2,幕后制作与作曲,日韩及国际音乐制作,international,泽野弘之,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-19,1,音乐与演出,1.2,幕后制作与作曲,日韩及国际音乐制作,international,Max Martin,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.2-20,1,音乐与演出,1.2,幕后制作与作曲,日韩及国际音乐制作,international,Finneas,原声带、词曲作品、制作合作、幕后访谈,unverified
+1.3-01,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内音乐厂牌,domestic_sinophone,摩登天空,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-02,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内音乐厂牌,domestic_sinophone,太合音乐,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-03,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内音乐厂牌,domestic_sinophone,滚石唱片,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-04,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内音乐厂牌,domestic_sinophone,相信音乐,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-05,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内音乐厂牌,domestic_sinophone,华研国际,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-06,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内演出品牌,domestic_sinophone,草莓音乐节,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-07,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内演出品牌,domestic_sinophone,迷笛音乐节,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-08,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内演出品牌,domestic_sinophone,MAO Livehouse,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-09,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内演出品牌,domestic_sinophone,秀动,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-10,1,音乐与演出,1.3,音乐厂牌与垂类组织,国内演出品牌,domestic_sinophone,大麦,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-11,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际唱片公司,international,Universal Music Group,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-12,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际唱片公司,international,Sony Music,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-13,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际唱片公司,international,Warner Music,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-14,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际唱片公司,international,HYBE,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-15,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际唱片公司,international,SM Entertainment,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-16,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际音乐节,international,Coachella,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-17,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际音乐节,international,Glastonbury,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-18,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际音乐节,international,Tomorrowland,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-19,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际音乐节,international,Fuji Rock,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+1.3-20,1,音乐与演出,1.3,音乐厂牌与垂类组织,国际音乐节,international,Summer Sonic,年度阵容、演出排期、唱片发行、限定实体唱片,unverified
+2.1-01,2,影视、戏剧与喜剧,2.1,导演与编剧,华语知名导演,domestic_sinophone,张艺谋,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-02,2,影视、戏剧与喜剧,2.1,导演与编剧,华语知名导演,domestic_sinophone,李安,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-03,2,影视、戏剧与喜剧,2.1,导演与编剧,华语知名导演,domestic_sinophone,王家卫,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-04,2,影视、戏剧与喜剧,2.1,导演与编剧,华语知名导演,domestic_sinophone,陈凯歌,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-05,2,影视、戏剧与喜剧,2.1,导演与编剧,华语知名导演,domestic_sinophone,冯小刚,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-06,2,影视、戏剧与喜剧,2.1,导演与编剧,华语中生代导演,domestic_sinophone,贾樟柯,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-07,2,影视、戏剧与喜剧,2.1,导演与编剧,华语中生代导演,domestic_sinophone,宁浩,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-08,2,影视、戏剧与喜剧,2.1,导演与编剧,华语中生代导演,domestic_sinophone,郭帆,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-09,2,影视、戏剧与喜剧,2.1,导演与编剧,华语中生代导演,domestic_sinophone,饺子（杨宇）,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-10,2,影视、戏剧与喜剧,2.1,导演与编剧,华语中生代导演,domestic_sinophone,文牧野,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-11,2,影视、戏剧与喜剧,2.1,导演与编剧,欧美导演,international,Christopher Nolan,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-12,2,影视、戏剧与喜剧,2.1,导演与编剧,欧美导演,international,Denis Villeneuve,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-13,2,影视、戏剧与喜剧,2.1,导演与编剧,欧美导演,international,James Cameron,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-14,2,影视、戏剧与喜剧,2.1,导演与编剧,欧美导演,international,Steven Spielberg,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-15,2,影视、戏剧与喜剧,2.1,导演与编剧,欧美导演,international,Martin Scorsese,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-16,2,影视、戏剧与喜剧,2.1,导演与编剧,日韩及国际导演,international,宫崎骏,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-17,2,影视、戏剧与喜剧,2.1,导演与编剧,日韩及国际导演,international,新海诚,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-18,2,影视、戏剧与喜剧,2.1,导演与编剧,日韩及国际导演,international,奉俊昊,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-19,2,影视、戏剧与喜剧,2.1,导演与编剧,日韩及国际导演,international,朴赞郁,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.1-20,2,影视、戏剧与喜剧,2.1,导演与编剧,日韩及国际导演,international,是枝裕和,新片立项、开机杀青、电影节入围、预告定档,unverified
+2.2-01,2,影视、戏剧与喜剧,2.2,演员,华语男演员,domestic_sinophone,梁朝伟,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-02,2,影视、戏剧与喜剧,2.2,演员,华语男演员,domestic_sinophone,刘德华,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-03,2,影视、戏剧与喜剧,2.2,演员,华语男演员,domestic_sinophone,成龙,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-04,2,影视、戏剧与喜剧,2.2,演员,华语男演员,domestic_sinophone,吴京,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-05,2,影视、戏剧与喜剧,2.2,演员,华语男演员,domestic_sinophone,沈腾,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-06,2,影视、戏剧与喜剧,2.2,演员,华语女演员及青年演员,domestic_sinophone,巩俐,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-07,2,影视、戏剧与喜剧,2.2,演员,华语女演员及青年演员,domestic_sinophone,章子怡,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-08,2,影视、戏剧与喜剧,2.2,演员,华语女演员及青年演员,domestic_sinophone,周迅,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-09,2,影视、戏剧与喜剧,2.2,演员,华语女演员及青年演员,domestic_sinophone,刘亦菲,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-10,2,影视、戏剧与喜剧,2.2,演员,华语女演员及青年演员,domestic_sinophone,易烊千玺,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-11,2,影视、戏剧与喜剧,2.2,演员,欧美男演员,international,Leonardo DiCaprio,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-12,2,影视、戏剧与喜剧,2.2,演员,欧美男演员,international,Tom Cruise,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-13,2,影视、戏剧与喜剧,2.2,演员,欧美男演员,international,Brad Pitt,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-14,2,影视、戏剧与喜剧,2.2,演员,欧美男演员,international,Robert Downey Jr.,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-15,2,影视、戏剧与喜剧,2.2,演员,欧美男演员,international,Timothée Chalamet,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-16,2,影视、戏剧与喜剧,2.2,演员,欧美及亚洲演员,international,Zendaya,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-17,2,影视、戏剧与喜剧,2.2,演员,欧美及亚洲演员,international,Emma Stone,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-18,2,影视、戏剧与喜剧,2.2,演员,欧美及亚洲演员,international,Scarlett Johansson,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-19,2,影视、戏剧与喜剧,2.2,演员,欧美及亚洲演员,international,宋康昊,新作、重要选角、奖项提名、深度访谈,unverified
+2.2-20,2,影视、戏剧与喜剧,2.2,演员,欧美及亚洲演员,international,李政宰,新作、重要选角、奖项提名、深度访谈,unverified
+2.3-01,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内单口喜剧,domestic_sinophone,李诞,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-02,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内单口喜剧,domestic_sinophone,呼兰,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-03,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内单口喜剧,domestic_sinophone,庞博,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-04,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内单口喜剧,domestic_sinophone,周奇墨,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-05,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内单口喜剧,domestic_sinophone,徐志胜,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-06,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内喜剧与戏剧,domestic_sinophone,马丽,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-07,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内喜剧与戏剧,domestic_sinophone,陈佩斯,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-08,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内喜剧与戏剧,domestic_sinophone,赖声川,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-09,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内喜剧与戏剧,domestic_sinophone,开心麻花,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-10,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国内喜剧与戏剧,domestic_sinophone,单立人喜剧,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-11,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际单口喜剧,international,Dave Chappelle,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-12,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际单口喜剧,international,Bill Burr,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-13,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际单口喜剧,international,Ricky Gervais,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-14,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际单口喜剧,international,Trevor Noah,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-15,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际单口喜剧,international,Kevin Hart,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-16,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际舞台艺术,international,Cirque du Soleil,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-17,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际舞台艺术,international,Andrew Lloyd Webber,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-18,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际舞台艺术,international,Lin-Manuel Miranda,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-19,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际舞台艺术,international,National Theatre Live,专场、巡演开票、舞台新作、线上特辑,unverified
+2.3-20,2,影视、戏剧与喜剧,2.3,喜剧与舞台,国际舞台艺术,international,Blue Man Group,专场、巡演开票、舞台新作、线上特辑,unverified
+2.4-01,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内电影公司,domestic_sinophone,中影集团,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-02,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内电影公司,domestic_sinophone,光线传媒,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-03,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内电影公司,domestic_sinophone,博纳影业,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-04,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内电影公司,domestic_sinophone,华谊兄弟,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-05,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内电影公司,domestic_sinophone,坏猴子影业,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-06,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内影视及动画,domestic_sinophone,正午阳光,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-07,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内影视及动画,domestic_sinophone,华策影视,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-08,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内影视及动画,domestic_sinophone,新丽传媒,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-09,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内影视及动画,domestic_sinophone,追光动画,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-10,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国内影视及动画,domestic_sinophone,爱奇艺,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-11,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际主流影视,international,Disney,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-12,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际主流影视,international,Warner Bros.,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-13,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际主流影视,international,Universal Pictures,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-14,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际主流影视,international,Paramount Pictures,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-15,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际主流影视,international,Sony Pictures,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-16,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际精品影视,international,Netflix,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-17,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际精品影视,international,HBO,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-18,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际精品影视,international,A24,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-19,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际精品影视,international,Pixar,年度片单、发行定档、流媒体上线、重点合作,unverified
+2.4-20,2,影视、戏剧与喜剧,2.4,制片厂与发行方,国际精品影视,international,吉卜力工作室,年度片单、发行定档、流媒体上线、重点合作,unverified
+3.1-01,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内大型游戏企业,domestic_sinophone,腾讯游戏,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-02,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内大型游戏企业,domestic_sinophone,网易游戏,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-03,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内大型游戏企业,domestic_sinophone,米哈游,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-04,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内大型游戏企业,domestic_sinophone,游戏科学,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-05,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内大型游戏企业,domestic_sinophone,莉莉丝游戏,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-06,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内特色工作室,domestic_sinophone,鹰角网络,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-07,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内特色工作室,domestic_sinophone,叠纸游戏,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-08,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内特色工作室,domestic_sinophone,库洛游戏,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-09,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内特色工作室,domestic_sinophone,西山居,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-10,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,国内特色工作室,domestic_sinophone,灵游坊,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-11,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,日本游戏制作人,international,宫本茂,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-12,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,日本游戏制作人,international,小岛秀夫,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-13,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,日本游戏制作人,international,宫崎英高,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-14,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,日本游戏制作人,international,青沼英二,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-15,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,日本游戏制作人,international,横尾太郎,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-16,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,欧美游戏工作室,international,Rockstar Games,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-17,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,欧美游戏工作室,international,Valve,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-18,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,欧美游戏工作室,international,CD PROJEKT RED,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-19,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,欧美游戏工作室,international,Riot Games,新作公布、实机演示、DLC、发售日期变更,unverified
+3.1-20,3,游戏、动漫与二次元,3.1,游戏制作人与工作室,欧美游戏工作室,international,Naughty Dog,新作公布、实机演示、DLC、发售日期变更,unverified
+3.2-01,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内漫画作者,domestic_sinophone,米二,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-02,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内漫画作者,domestic_sinophone,许先哲,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-03,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内漫画作者,domestic_sinophone,夏达,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-04,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内漫画作者,domestic_sinophone,使徒子,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-05,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内漫画作者,domestic_sinophone,非人哉工作室,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-06,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内动画制作,domestic_sinophone,追光动画,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-07,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内动画制作,domestic_sinophone,玄机科技,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-08,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内动画制作,domestic_sinophone,彩色铅笔动画,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-09,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内动画制作,domestic_sinophone,好传动画,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-10,3,游戏、动漫与二次元,3.2,漫画家与动画人,国内动画制作,domestic_sinophone,绘梦动画,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-11,3,游戏、动漫与二次元,3.2,漫画家与动画人,日本漫画家,international,尾田荣一郎,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-12,3,游戏、动漫与二次元,3.2,漫画家与动画人,日本漫画家,international,井上雄彦,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-13,3,游戏、动漫与二次元,3.2,漫画家与动画人,日本漫画家,international,青山刚昌,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-14,3,游戏、动漫与二次元,3.2,漫画家与动画人,日本漫画家,international,富坚义博,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-15,3,游戏、动漫与二次元,3.2,漫画家与动画人,日本漫画家,international,藤本树,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-16,3,游戏、动漫与二次元,3.2,漫画家与动画人,国际动画制作,international,京都动画,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-17,3,游戏、动漫与二次元,3.2,漫画家与动画人,国际动画制作,international,MAPPA,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-18,3,游戏、动漫与二次元,3.2,漫画家与动画人,国际动画制作,international,ufotable,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-19,3,游戏、动漫与二次元,3.2,漫画家与动画人,国际动画制作,international,TRIGGER,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.2-20,3,游戏、动漫与二次元,3.2,漫画家与动画人,国际动画制作,international,Fortiche,新连载、休刊复刊、动画新作、剧场版、画展,unverified
+3.3-01,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内配音演员,domestic_sinophone,山新,新配音角色、联动、个人企划、重要周边,unverified
+3.3-02,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内配音演员,domestic_sinophone,阿杰,新配音角色、联动、个人企划、重要周边,unverified
+3.3-03,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内配音演员,domestic_sinophone,边江,新配音角色、联动、个人企划、重要周边,unverified
+3.3-04,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内配音演员,domestic_sinophone,季冠霖,新配音角色、联动、个人企划、重要周边,unverified
+3.3-05,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内配音演员,domestic_sinophone,陶典,新配音角色、联动、个人企划、重要周边,unverified
+3.3-06,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内虚拟创作者,domestic_sinophone,洛天依,新配音角色、联动、个人企划、重要周边,unverified
+3.3-07,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内虚拟创作者,domestic_sinophone,乐正绫,新配音角色、联动、个人企划、重要周边,unverified
+3.3-08,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内虚拟创作者,domestic_sinophone,A-SOUL,新配音角色、联动、个人企划、重要周边,unverified
+3.3-09,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内虚拟创作者,domestic_sinophone,泠鸢yousa,新配音角色、联动、个人企划、重要周边,unverified
+3.3-10,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国内虚拟创作者,domestic_sinophone,VirtuaReal,新配音角色、联动、个人企划、重要周边,unverified
+3.3-11,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,日本声优,international,花泽香菜,新配音角色、联动、个人企划、重要周边,unverified
+3.3-12,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,日本声优,international,宫野真守,新配音角色、联动、个人企划、重要周边,unverified
+3.3-13,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,日本声优,international,钉宫理惠,新配音角色、联动、个人企划、重要周边,unverified
+3.3-14,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,日本声优,international,早见沙织,新配音角色、联动、个人企划、重要周边,unverified
+3.3-15,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,日本声优,international,津田健次郎,新配音角色、联动、个人企划、重要周边,unverified
+3.3-16,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国际虚拟创作及模型,international,hololive,新配音角色、联动、个人企划、重要周边,unverified
+3.3-17,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国际虚拟创作及模型,international,NIJISANJI,新配音角色、联动、个人企划、重要周边,unverified
+3.3-18,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国际虚拟创作及模型,international,绊爱,新配音角色、联动、个人企划、重要周边,unverified
+3.3-19,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国际虚拟创作及模型,international,Good Smile Company,新配音角色、联动、个人企划、重要周边,unverified
+3.3-20,3,游戏、动漫与二次元,3.3,声优与虚拟创作者,国际虚拟创作及模型,international,寿屋,新配音角色、联动、个人企划、重要周边,unverified
+4.1-01,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内互联网,domestic_sinophone,马化腾,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-02,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内互联网,domestic_sinophone,张一鸣,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-03,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内互联网,domestic_sinophone,王兴,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-04,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内互联网,domestic_sinophone,黄峥,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-05,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内互联网,domestic_sinophone,李彦宏,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-06,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内硬件与制造,domestic_sinophone,雷军,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-07,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内硬件与制造,domestic_sinophone,任正非,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-08,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内硬件与制造,domestic_sinophone,王传福,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-09,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内硬件与制造,domestic_sinophone,汪滔,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-10,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国内硬件与制造,domestic_sinophone,曾毓群,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-11,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际互联网与科技,international,Elon Musk,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-12,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际互联网与科技,international,Jensen Huang（黄仁勋）,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-13,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际互联网与科技,international,Tim Cook,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-14,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际互联网与科技,international,Satya Nadella,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-15,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际互联网与科技,international,Sundar Pichai,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-16,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际商业与产品,international,Jeff Bezos,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-17,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际商业与产品,international,Mark Zuckerberg,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-18,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际商业与产品,international,Lisa Su（苏姿丰）,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-19,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际商业与产品,international,Jony Ive,新品发布、战略调整、核心发言、开源大版本,unverified
+4.1-20,4,科技、AI 与商业投资,4.1,科技掌门人与产品人,国际商业与产品,international,Linus Torvalds,新品发布、战略调整、核心发言、开源大版本,unverified
+4.2-01,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国AI创业者,domestic_sinophone,梁文锋,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-02,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国AI创业者,domestic_sinophone,杨植麟,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-03,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国AI创业者,domestic_sinophone,李开复,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-04,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国AI创业者,domestic_sinophone,王小川,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-05,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国AI创业者,domestic_sinophone,唐杰,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-06,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国及华人AI学者,domestic_sinophone,李飞飞,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-07,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国及华人AI学者,domestic_sinophone,吴恩达,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-08,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国及华人AI学者,domestic_sinophone,朱松纯,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-09,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国及华人AI学者,domestic_sinophone,何恺明,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-10,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,中国及华人AI学者,domestic_sinophone,周志华,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-11,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI实验室代表,international,Sam Altman,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-12,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI实验室代表,international,Demis Hassabis,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-13,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI实验室代表,international,Dario Amodei,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-14,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI实验室代表,international,Ilya Sutskever,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-15,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI实验室代表,international,Yann LeCun,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-16,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI研究与应用,international,Andrej Karpathy,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-17,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI研究与应用,international,Geoffrey Hinton,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-18,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI研究与应用,international,Yoshua Bengio,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-19,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI研究与应用,international,Simon Willison,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.2-20,4,科技、AI 与商业投资,4.2,AI 领域研究者与开发者,国际AI研究与应用,international,Ethan Mollick,新模型、工具发布、研究成果、技术博客、评测,unverified
+4.3-01,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内及华人投资人,domestic_sinophone,段永平,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-02,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内及华人投资人,domestic_sinophone,李录,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-03,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内及华人投资人,domestic_sinophone,张磊,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-04,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内及华人投资人,domestic_sinophone,邱国鹭,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-05,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内及华人投资人,domestic_sinophone,但斌,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-06,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内经济学者,domestic_sinophone,陆铭,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-07,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内经济学者,domestic_sinophone,林毅夫,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-08,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内经济学者,domestic_sinophone,刘元春,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-09,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内经济学者,domestic_sinophone,李迅雷,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-10,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国内经济学者,domestic_sinophone,黄益平,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-11,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际投资人,international,Warren Buffett,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-12,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际投资人,international,Ray Dalio,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-13,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际投资人,international,Howard Marks,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-14,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际投资人,international,Peter Lynch,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-15,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际投资人,international,Bill Ackman,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-16,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际经济与投资研究,international,Aswath Damodaran,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-17,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际经济与投资研究,international,Robert Shiller,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-18,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际经济与投资研究,international,Paul Krugman,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-19,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际经济与投资研究,international,Joseph Stiglitz,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.3-20,4,科技、AI 与商业投资,4.3,投资人与财经观察者,国际经济与投资研究,international,Ben Felix,季度持仓、股东信、重要市场观点、政策解读,unverified
+4.4-01,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内商业财经媒体,domestic_sinophone,财新,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-02,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内商业财经媒体,domestic_sinophone,第一财经,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-03,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内商业财经媒体,domestic_sinophone,晚点LatePost,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-04,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内商业财经媒体,domestic_sinophone,36氪,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-05,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内商业财经媒体,domestic_sinophone,虎嗅,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-06,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内科技媒体,domestic_sinophone,机器之心,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-07,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内科技媒体,domestic_sinophone,量子位,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-08,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内科技媒体,domestic_sinophone,极客公园,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-09,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内科技媒体,domestic_sinophone,爱范儿,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-10,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国内科技媒体,domestic_sinophone,IT之家,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-11,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际科技商业媒体,international,Bloomberg,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-12,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际科技商业媒体,international,Reuters,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-13,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际科技商业媒体,international,Financial Times,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-14,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际科技商业媒体,international,MIT Technology Review,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-15,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际科技商业媒体,international,Wired,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-16,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际独立分析与行业媒体,international,Stratechery,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-17,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际独立分析与行业媒体,international,Benedict Evans,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-18,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际独立分析与行业媒体,international,SemiAnalysis,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-19,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际独立分析与行业媒体,international,The Information,深度报道、行业报告、商业模式分析、供应链研究,unverified
+4.4-20,4,科技、AI 与商业投资,4.4,科技媒体与独立分析师,国际独立分析与行业媒体,international,The Verge,深度报道、行业报告、商业模式分析、供应链研究,unverified
+5.1-01,5,阅读、思想与深度内容,5.1,作家与学者,中国文学作家,domestic_sinophone,余华,新书、学术成果、签售、重要对谈,unverified
+5.1-02,5,阅读、思想与深度内容,5.1,作家与学者,中国文学作家,domestic_sinophone,莫言,新书、学术成果、签售、重要对谈,unverified
+5.1-03,5,阅读、思想与深度内容,5.1,作家与学者,中国文学作家,domestic_sinophone,刘慈欣,新书、学术成果、签售、重要对谈,unverified
+5.1-04,5,阅读、思想与深度内容,5.1,作家与学者,中国文学作家,domestic_sinophone,王安忆,新书、学术成果、签售、重要对谈,unverified
+5.1-05,5,阅读、思想与深度内容,5.1,作家与学者,中国文学作家,domestic_sinophone,苏童,新书、学术成果、签售、重要对谈,unverified
+5.1-06,5,阅读、思想与深度内容,5.1,作家与学者,中国人文与社会学者,domestic_sinophone,项飙,新书、学术成果、签售、重要对谈,unverified
+5.1-07,5,阅读、思想与深度内容,5.1,作家与学者,中国人文与社会学者,domestic_sinophone,许纪霖,新书、学术成果、签售、重要对谈,unverified
+5.1-08,5,阅读、思想与深度内容,5.1,作家与学者,中国人文与社会学者,domestic_sinophone,梁文道,新书、学术成果、签售、重要对谈,unverified
+5.1-09,5,阅读、思想与深度内容,5.1,作家与学者,中国人文与社会学者,domestic_sinophone,罗新,新书、学术成果、签售、重要对谈,unverified
+5.1-10,5,阅读、思想与深度内容,5.1,作家与学者,中国人文与社会学者,domestic_sinophone,戴锦华,新书、学术成果、签售、重要对谈,unverified
+5.1-11,5,阅读、思想与深度内容,5.1,作家与学者,国际文学作家,international,村上春树,新书、学术成果、签售、重要对谈,unverified
+5.1-12,5,阅读、思想与深度内容,5.1,作家与学者,国际文学作家,international,石黑一雄,新书、学术成果、签售、重要对谈,unverified
+5.1-13,5,阅读、思想与深度内容,5.1,作家与学者,国际文学作家,international,韩江,新书、学术成果、签售、重要对谈,unverified
+5.1-14,5,阅读、思想与深度内容,5.1,作家与学者,国际文学作家,international,Margaret Atwood,新书、学术成果、签售、重要对谈,unverified
+5.1-15,5,阅读、思想与深度内容,5.1,作家与学者,国际文学作家,international,Stephen King,新书、学术成果、签售、重要对谈,unverified
+5.1-16,5,阅读、思想与深度内容,5.1,作家与学者,国际思想与非虚构作家,international,Yuval Noah Harari,新书、学术成果、签售、重要对谈,unverified
+5.1-17,5,阅读、思想与深度内容,5.1,作家与学者,国际思想与非虚构作家,international,Nassim Nicholas Taleb,新书、学术成果、签售、重要对谈,unverified
+5.1-18,5,阅读、思想与深度内容,5.1,作家与学者,国际思想与非虚构作家,international,Steven Pinker,新书、学术成果、签售、重要对谈,unverified
+5.1-19,5,阅读、思想与深度内容,5.1,作家与学者,国际思想与非虚构作家,international,Cal Newport,新书、学术成果、签售、重要对谈,unverified
+5.1-20,5,阅读、思想与深度内容,5.1,作家与学者,国际思想与非虚构作家,international,Jonathan Haidt,新书、学术成果、签售、重要对谈,unverified
+5.2-01,5,阅读、思想与深度内容,5.2,播客主理人,中文人文与生活,domestic_sinophone,忽左忽右,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-02,5,阅读、思想与深度内容,5.2,播客主理人,中文人文与生活,domestic_sinophone,故事FM,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-03,5,阅读、思想与深度内容,5.2,播客主理人,中文人文与生活,domestic_sinophone,随机波动,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-04,5,阅读、思想与深度内容,5.2,播客主理人,中文人文与生活,domestic_sinophone,日谈公园,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-05,5,阅读、思想与深度内容,5.2,播客主理人,中文人文与生活,domestic_sinophone,东亚观察局,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-06,5,阅读、思想与深度内容,5.2,播客主理人,中文商业与科技,domestic_sinophone,硅谷101,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-07,5,阅读、思想与深度内容,5.2,播客主理人,中文商业与科技,domestic_sinophone,商业就是这样,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-08,5,阅读、思想与深度内容,5.2,播客主理人,中文商业与科技,domestic_sinophone,张小珺商业访谈录,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-09,5,阅读、思想与深度内容,5.2,播客主理人,中文商业与科技,domestic_sinophone,知行小酒馆,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-10,5,阅读、思想与深度内容,5.2,播客主理人,中文商业与科技,domestic_sinophone,声东击西,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-11,5,阅读、思想与深度内容,5.2,播客主理人,国际访谈播客,international,The Joe Rogan Experience,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-12,5,阅读、思想与深度内容,5.2,播客主理人,国际访谈播客,international,Lex Fridman Podcast,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-13,5,阅读、思想与深度内容,5.2,播客主理人,国际访谈播客,international,The Diary of a CEO,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-14,5,阅读、思想与深度内容,5.2,播客主理人,国际访谈播客,international,The Tim Ferriss Show,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-15,5,阅读、思想与深度内容,5.2,播客主理人,国际访谈播客,international,The Ezra Klein Show,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-16,5,阅读、思想与深度内容,5.2,播客主理人,国际知识与商业播客,international,Acquired,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-17,5,阅读、思想与深度内容,5.2,播客主理人,国际知识与商业播客,international,Huberman Lab,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-18,5,阅读、思想与深度内容,5.2,播客主理人,国际知识与商业播客,international,Hidden Brain,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-19,5,阅读、思想与深度内容,5.2,播客主理人,国际知识与商业播客,international,Freakonomics Radio,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.2-20,5,阅读、思想与深度内容,5.2,播客主理人,国际知识与商业播客,international,Dwarkesh Podcast,重点嘉宾、特别企划、线下活动、代表性单集,unverified
+5.3-01,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科技与商业,domestic_sinophone,影视飓风,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-02,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科技与商业,domestic_sinophone,何同学,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-03,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科技与商业,domestic_sinophone,小Lin说,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-04,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科技与商业,domestic_sinophone,IC实验室,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-05,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科技与商业,domestic_sinophone,远川研究所,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-06,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科普与文化,domestic_sinophone,星球研究所,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-07,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科普与文化,domestic_sinophone,毕导,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-08,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科普与文化,domestic_sinophone,无穷小亮的科普日常,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-09,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科普与文化,domestic_sinophone,食贫道,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-10,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国内科普与文化,domestic_sinophone,罗翔说刑法,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-11,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科学与教育,international,Veritasium,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-12,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科学与教育,international,Kurzgesagt,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-13,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科学与教育,international,3Blue1Brown,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-14,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科学与教育,international,Mark Rober,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-15,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科学与教育,international,Vsauce,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-16,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科技与文化,international,Marques Brownlee,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-17,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科技与文化,international,Linus Tech Tips,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-18,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科技与文化,international,Johnny Harris,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-19,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科技与文化,international,Thomas Flight,高质量长视频、纪录片、深度图文、专题更新,unverified
+5.3-20,5,阅读、思想与深度内容,5.3,长视频／图文创作者,国际科技与文化,international,The B1M,高质量长视频、纪录片、深度图文、专题更新,unverified
+6.1-01,6,设计、美学与生活方式,6.1,设计师与艺术家,中国建筑与空间,domestic_sinophone,马岩松,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-02,6,设计、美学与生活方式,6.1,设计师与艺术家,中国建筑与空间,domestic_sinophone,王澍,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-03,6,设计、美学与生活方式,6.1,设计师与艺术家,中国建筑与空间,domestic_sinophone,朱锫,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-04,6,设计、美学与生活方式,6.1,设计师与艺术家,中国建筑与空间,domestic_sinophone,刘家琨,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-05,6,设计、美学与生活方式,6.1,设计师与艺术家,中国建筑与空间,domestic_sinophone,张永和,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-06,6,设计、美学与生活方式,6.1,设计师与艺术家,中国艺术与设计,domestic_sinophone,蔡国强,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-07,6,设计、美学与生活方式,6.1,设计师与艺术家,中国艺术与设计,domestic_sinophone,徐冰,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-08,6,设计、美学与生活方式,6.1,设计师与艺术家,中国艺术与设计,domestic_sinophone,刘小东,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-09,6,设计、美学与生活方式,6.1,设计师与艺术家,中国艺术与设计,domestic_sinophone,靳埭强,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-10,6,设计、美学与生活方式,6.1,设计师与艺术家,中国艺术与设计,domestic_sinophone,陈幼坚,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-11,6,设计、美学与生活方式,6.1,设计师与艺术家,国际建筑与工业设计,international,安藤忠雄,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-12,6,设计、美学与生活方式,6.1,设计师与艺术家,国际建筑与工业设计,international,隈研吾,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-13,6,设计、美学与生活方式,6.1,设计师与艺术家,国际建筑与工业设计,international,深泽直人,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-14,6,设计、美学与生活方式,6.1,设计师与艺术家,国际建筑与工业设计,international,原研哉,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-15,6,设计、美学与生活方式,6.1,设计师与艺术家,国际建筑与工业设计,international,Bjarke Ingels,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-16,6,设计、美学与生活方式,6.1,设计师与艺术家,国际当代艺术与设计,international,Jony Ive,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-17,6,设计、美学与生活方式,6.1,设计师与艺术家,国际当代艺术与设计,international,Marc Newson,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-18,6,设计、美学与生活方式,6.1,设计师与艺术家,国际当代艺术与设计,international,Banksy,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-19,6,设计、美学与生活方式,6.1,设计师与艺术家,国际当代艺术与设计,international,草间弥生,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.1-20,6,设计、美学与生活方式,6.1,设计师与艺术家,国际当代艺术与设计,international,Olafur Eliasson,新作品、作品集、巡展、重要联名、设计奖项,unverified
+6.2-01,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内大众服饰,domestic_sinophone,李宁,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-02,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内大众服饰,domestic_sinophone,安踏,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-03,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内大众服饰,domestic_sinophone,波司登,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-04,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内大众服饰,domestic_sinophone,海澜之家,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-05,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内大众服饰,domestic_sinophone,太平鸟,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-06,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内设计及户外品牌,domestic_sinophone,ICICLE之禾,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-07,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内设计及户外品牌,domestic_sinophone,JNBY江南布衣,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-08,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内设计及户外品牌,domestic_sinophone,Randomevent,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-09,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内设计及户外品牌,domestic_sinophone,ROARINGWILD,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-10,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国内设计及户外品牌,domestic_sinophone,凯乐石,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-11,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际大众及运动品牌,international,UNIQLO,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-12,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际大众及运动品牌,international,ZARA,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-13,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际大众及运动品牌,international,Nike,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-14,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际大众及运动品牌,international,Adidas,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-15,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际大众及运动品牌,international,lululemon,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-16,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际设计及户外品牌,international,Lemaire,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-17,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际设计及户外品牌,international,COS,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-18,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际设计及户外品牌,international,Arc’teryx,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-19,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际设计及户外品牌,international,Patagonia,换季新品、核心单品、技术迭代、重要联名,unverified
+6.2-20,6,设计、美学与生活方式,6.2,穿搭与品牌主理人,国际设计及户外品牌,international,The North Face,换季新品、核心单品、技术迭代、重要联名,unverified
+6.3-01,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内美食创作者,domestic_sinophone,王刚,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-02,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内美食创作者,domestic_sinophone,老饭骨,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-03,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内美食创作者,domestic_sinophone,李子柒,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-04,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内美食创作者,domestic_sinophone,绵羊料理,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-05,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内美食创作者,domestic_sinophone,日食记,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-06,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内咖啡及餐饮品牌,domestic_sinophone,瑞幸咖啡,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-07,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内咖啡及餐饮品牌,domestic_sinophone,Manner,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-08,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内咖啡及餐饮品牌,domestic_sinophone,喜茶,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-09,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内咖啡及餐饮品牌,domestic_sinophone,霸王茶姬,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-10,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国内咖啡及餐饮品牌,domestic_sinophone,海底捞,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-11,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际主厨与美食创作者,international,Gordon Ramsay,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-12,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际主厨与美食创作者,international,Jamie Oliver,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-13,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际主厨与美食创作者,international,J. Kenji López-Alt,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-14,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际主厨与美食创作者,international,Massimo Bottura,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-15,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际主厨与美食创作者,international,Joshua Weissman,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-16,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际生活及咖啡品牌,international,Starbucks,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-17,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际生活及咖啡品牌,international,Blue Bottle Coffee,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-18,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际生活及咖啡品牌,international,% Arabica,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-19,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际生活及咖啡品牌,international,MUJI,新店、限定菜单、代表性新品、年度榜单,unverified
+6.3-20,6,设计、美学与生活方式,6.3,美食、咖啡与生活空间,国际生活及咖啡品牌,international,蔦屋书店,新店、限定菜单、代表性新品、年度榜单,unverified
+7.1-01,7,运动、竞技与健康,7.1,职业运动员与教练,中国球类运动员,domestic_sinophone,郑钦文,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-02,7,运动、竞技与健康,7.1,职业运动员与教练,中国球类运动员,domestic_sinophone,王楚钦,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-03,7,运动、竞技与健康,7.1,职业运动员与教练,中国球类运动员,domestic_sinophone,孙颖莎,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-04,7,运动、竞技与健康,7.1,职业运动员与教练,中国球类运动员,domestic_sinophone,樊振东,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-05,7,运动、竞技与健康,7.1,职业运动员与教练,中国球类运动员,domestic_sinophone,石宇奇,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-06,7,运动、竞技与健康,7.1,职业运动员与教练,中国其他项目运动员,domestic_sinophone,潘展乐,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-07,7,运动、竞技与健康,7.1,职业运动员与教练,中国其他项目运动员,domestic_sinophone,全红婵,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-08,7,运动、竞技与健康,7.1,职业运动员与教练,中国其他项目运动员,domestic_sinophone,谷爱凌,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-09,7,运动、竞技与健康,7.1,职业运动员与教练,中国其他项目运动员,domestic_sinophone,张伟丽,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-10,7,运动、竞技与健康,7.1,职业运动员与教练,中国其他项目运动员,domestic_sinophone,苏翊鸣,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-11,7,运动、竞技与健康,7.1,职业运动员与教练,国际篮球与足球,international,LeBron James,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-12,7,运动、竞技与健康,7.1,职业运动员与教练,国际篮球与足球,international,Stephen Curry,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-13,7,运动、竞技与健康,7.1,职业运动员与教练,国际篮球与足球,international,Lionel Messi,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-14,7,运动、竞技与健康,7.1,职业运动员与教练,国际篮球与足球,international,Cristiano Ronaldo,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-15,7,运动、竞技与健康,7.1,职业运动员与教练,国际篮球与足球,international,Kylian Mbappé,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-16,7,运动、竞技与健康,7.1,职业运动员与教练,国际其他项目,international,Carlos Alcaraz,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-17,7,运动、竞技与健康,7.1,职业运动员与教练,国际其他项目,international,Jannik Sinner,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-18,7,运动、竞技与健康,7.1,职业运动员与教练,国际其他项目,international,Novak Djokovic,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-19,7,运动、竞技与健康,7.1,职业运动员与教练,国际其他项目,international,Max Verstappen,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.1-20,7,运动、竞技与健康,7.1,职业运动员与教练,国际其他项目,international,Lewis Hamilton,重要赛程与赛果、纪录、转会、伤病恢复,unverified
+7.2-01,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞选手,domestic_sinophone,Knight,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-02,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞选手,domestic_sinophone,JackeyLove,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-03,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞选手,domestic_sinophone,Xiaohu,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-04,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞选手,domestic_sinophone,曾卓君（小孩）,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-05,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞选手,domestic_sinophone,花海,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-06,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞战队,domestic_sinophone,BLG,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-07,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞战队,domestic_sinophone,TES,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-08,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞战队,domestic_sinophone,EDG,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-09,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞战队,domestic_sinophone,成都AG超玩会,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-10,7,运动、竞技与健康,7.2,电竞选手与战队,国内电竞战队,domestic_sinophone,WBG,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-11,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞选手,international,Faker,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-12,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞选手,international,Chovy,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-13,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞选手,international,ZywOo,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-14,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞选手,international,donk,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-15,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞选手,international,梅原大吾,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-16,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞战队,international,T1,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-17,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞战队,international,Gen.G,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-18,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞战队,international,Team Spirit,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-19,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞战队,international,Team Vitality,转会、重大赛程、关键赛果、阵容变化,unverified
+7.2-20,7,运动、竞技与健康,7.2,电竞选手与战队,国际电竞战队,international,G2 Esports,转会、重大赛程、关键赛果、阵容变化,unverified
+7.3-01,7,运动、竞技与健康,7.3,科学健身与运动科普,国内健身科普,domestic_sinophone,卓叔增重,新研究、循证训练、营养指南、康复科普,unverified
+7.3-02,7,运动、竞技与健康,7.3,科学健身与运动科普,国内健身科普,domestic_sinophone,陈柏龄,新研究、循证训练、营养指南、康复科普,unverified
+7.3-03,7,运动、竞技与健康,7.3,科学健身与运动科普,国内健身科普,domestic_sinophone,仰望尾迹云,新研究、循证训练、营养指南、康复科普,unverified
+7.3-04,7,运动、竞技与健康,7.3,科学健身与运动科普,国内健身科普,domestic_sinophone,赛普健身,新研究、循证训练、营养指南、康复科普,unverified
+7.3-05,7,运动、竞技与健康,7.3,科学健身与运动科普,国内健身科普,domestic_sinophone,北京体育大学,新研究、循证训练、营养指南、康复科普,unverified
+7.3-06,7,运动、竞技与健康,7.3,科学健身与运动科普,国内营养及运动研究,domestic_sinophone,顾中一,新研究、循证训练、营养指南、康复科普,unverified
+7.3-07,7,运动、竞技与健康,7.3,科学健身与运动科普,国内营养及运动研究,domestic_sinophone,范志红,新研究、循证训练、营养指南、康复科普,unverified
+7.3-08,7,运动、竞技与健康,7.3,科学健身与运动科普,国内营养及运动研究,domestic_sinophone,中国营养学会,新研究、循证训练、营养指南、康复科普,unverified
+7.3-09,7,运动、竞技与健康,7.3,科学健身与运动科普,国内营养及运动研究,domestic_sinophone,中国体育科学学会,新研究、循证训练、营养指南、康复科普,unverified
+7.3-10,7,运动、竞技与健康,7.3,科学健身与运动科普,国内营养及运动研究,domestic_sinophone,国家体育总局运动医学研究所,新研究、循证训练、营养指南、康复科普,unverified
+7.3-11,7,运动、竞技与健康,7.3,科学健身与运动科普,国际训练及增肌,international,Jeff Nippard,新研究、循证训练、营养指南、康复科普,unverified
+7.3-12,7,运动、竞技与健康,7.3,科学健身与运动科普,国际训练及增肌,international,Mike Israetel,新研究、循证训练、营养指南、康复科普,unverified
+7.3-13,7,运动、竞技与健康,7.3,科学健身与运动科普,国际训练及增肌,international,Brad Schoenfeld,新研究、循证训练、营养指南、康复科普,unverified
+7.3-14,7,运动、竞技与健康,7.3,科学健身与运动科普,国际训练及增肌,international,Eric Helms,新研究、循证训练、营养指南、康复科普,unverified
+7.3-15,7,运动、竞技与健康,7.3,科学健身与运动科普,国际训练及增肌,international,Menno Henselmans,新研究、循证训练、营养指南、康复科普,unverified
+7.3-16,7,运动、竞技与健康,7.3,科学健身与运动科普,国际康复及营养,international,E3 Rehab,新研究、循证训练、营养指南、康复科普,unverified
+7.3-17,7,运动、竞技与健康,7.3,科学健身与运动科普,国际康复及营养,international,Examine,新研究、循证训练、营养指南、康复科普,unverified
+7.3-18,7,运动、竞技与健康,7.3,科学健身与运动科普,国际康复及营养,international,Alan Aragon,新研究、循证训练、营养指南、康复科普,unverified
+7.3-19,7,运动、竞技与健康,7.3,科学健身与运动科普,国际康复及营养,international,Stronger by Science,新研究、循证训练、营养指南、康复科普,unverified
+7.3-20,7,运动、竞技与健康,7.3,科学健身与运动科普,国际康复及营养,international,Andy Galpin,新研究、循证训练、营养指南、康复科普,unverified
+8.1-01,8,非人物追踪项,8.1,具体作品 IP,国内电影与文学IP,domestic_sinophone,流浪地球,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-02,8,非人物追踪项,8.1,具体作品 IP,国内电影与文学IP,domestic_sinophone,三体,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-03,8,非人物追踪项,8.1,具体作品 IP,国内电影与文学IP,domestic_sinophone,哪吒系列,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-04,8,非人物追踪项,8.1,具体作品 IP,国内电影与文学IP,domestic_sinophone,封神系列,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-05,8,非人物追踪项,8.1,具体作品 IP,国内电影与文学IP,domestic_sinophone,唐人街探案,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-06,8,非人物追踪项,8.1,具体作品 IP,国内游戏与动漫IP,domestic_sinophone,黑神话,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-07,8,非人物追踪项,8.1,具体作品 IP,国内游戏与动漫IP,domestic_sinophone,原神,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-08,8,非人物追踪项,8.1,具体作品 IP,国内游戏与动漫IP,domestic_sinophone,一人之下,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-09,8,非人物追踪项,8.1,具体作品 IP,国内游戏与动漫IP,domestic_sinophone,斗罗大陆,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-10,8,非人物追踪项,8.1,具体作品 IP,国内游戏与动漫IP,domestic_sinophone,凡人修仙传,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-11,8,非人物追踪项,8.1,具体作品 IP,国际影视IP,international,哈利·波特,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-12,8,非人物追踪项,8.1,具体作品 IP,国际影视IP,international,漫威电影宇宙,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-13,8,非人物追踪项,8.1,具体作品 IP,国际影视IP,international,DC宇宙,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-14,8,非人物追踪项,8.1,具体作品 IP,国际影视IP,international,阿凡达,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-15,8,非人物追踪项,8.1,具体作品 IP,国际影视IP,international,星球大战,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-16,8,非人物追踪项,8.1,具体作品 IP,国际游戏与动漫IP,international,GTA,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-17,8,非人物追踪项,8.1,具体作品 IP,国际游戏与动漫IP,international,宝可梦,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-18,8,非人物追踪项,8.1,具体作品 IP,国际游戏与动漫IP,international,塞尔达传说,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-19,8,非人物追踪项,8.1,具体作品 IP,国际游戏与动漫IP,international,生化危机,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.1-20,8,非人物追踪项,8.1,具体作品 IP,国际游戏与动漫IP,international,海贼王,续作立项、定档、预告、发售、重要衍生作品,unverified
+8.2-01,8,非人物追踪项,8.2,固定品牌或产品线,国内消费电子,domestic_sinophone,华为,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-02,8,非人物追踪项,8.2,固定品牌或产品线,国内消费电子,domestic_sinophone,小米,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-03,8,非人物追踪项,8.2,固定品牌或产品线,国内消费电子,domestic_sinophone,OPPO,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-04,8,非人物追踪项,8.2,固定品牌或产品线,国内消费电子,domestic_sinophone,vivo,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-05,8,非人物追踪项,8.2,固定品牌或产品线,国内消费电子,domestic_sinophone,大疆DJI,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-06,8,非人物追踪项,8.2,固定品牌或产品线,国内生活消费与出行,domestic_sinophone,比亚迪,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-07,8,非人物追踪项,8.2,固定品牌或产品线,国内生活消费与出行,domestic_sinophone,理想汽车,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-08,8,非人物追踪项,8.2,固定品牌或产品线,国内生活消费与出行,domestic_sinophone,海尔,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-09,8,非人物追踪项,8.2,固定品牌或产品线,国内生活消费与出行,domestic_sinophone,美的,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-10,8,非人物追踪项,8.2,固定品牌或产品线,国内生活消费与出行,domestic_sinophone,农夫山泉,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-11,8,非人物追踪项,8.2,固定品牌或产品线,国际消费电子及AI,international,Apple,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-12,8,非人物追踪项,8.2,固定品牌或产品线,国际消费电子及AI,international,Samsung,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-13,8,非人物追踪项,8.2,固定品牌或产品线,国际消费电子及AI,international,Sony,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-14,8,非人物追踪项,8.2,固定品牌或产品线,国际消费电子及AI,international,ChatGPT,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-15,8,非人物追踪项,8.2,固定品牌或产品线,国际消费电子及AI,international,Google Gemini,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-16,8,非人物追踪项,8.2,固定品牌或产品线,国际生活消费品牌,international,IKEA,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-17,8,非人物追踪项,8.2,固定品牌或产品线,国际生活消费品牌,international,Costco,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-18,8,非人物追踪项,8.2,固定品牌或产品线,国际生活消费品牌,international,山姆会员商店,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-19,8,非人物追踪项,8.2,固定品牌或产品线,国际生活消费品牌,international,迪卡侬,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.2-20,8,非人物追踪项,8.2,固定品牌或产品线,国际生活消费品牌,international,New Balance,重要改款、技术迭代、年度新品、实质性促销,unverified
+8.3-01,8,非人物追踪项,8.3,文化与展会节点,国内电影及文化活动,domestic_sinophone,上海国际电影节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-02,8,非人物追踪项,8.3,文化与展会节点,国内电影及文化活动,domestic_sinophone,北京国际电影节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-03,8,非人物追踪项,8.3,文化与展会节点,国内电影及文化活动,domestic_sinophone,平遥国际电影展,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-04,8,非人物追踪项,8.3,文化与展会节点,国内电影及文化活动,domestic_sinophone,深圳文博会,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-05,8,非人物追踪项,8.3,文化与展会节点,国内电影及文化活动,domestic_sinophone,中国国际动漫节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-06,8,非人物追踪项,8.3,文化与展会节点,国内商业及科技展会,domestic_sinophone,中国国际进口博览会,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-07,8,非人物追踪项,8.3,文化与展会节点,国内商业及科技展会,domestic_sinophone,广交会,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-08,8,非人物追踪项,8.3,文化与展会节点,国内商业及科技展会,domestic_sinophone,世界人工智能大会,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-09,8,非人物追踪项,8.3,文化与展会节点,国内商业及科技展会,domestic_sinophone,ChinaJoy,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-10,8,非人物追踪项,8.3,文化与展会节点,国内商业及科技展会,domestic_sinophone,广州国际车展,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-11,8,非人物追踪项,8.3,文化与展会节点,国际科技及消费展会,international,CES,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-12,8,非人物追踪项,8.3,文化与展会节点,国际科技及消费展会,international,MWC,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-13,8,非人物追踪项,8.3,文化与展会节点,国际科技及消费展会,international,IFA,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-14,8,非人物追踪项,8.3,文化与展会节点,国际科技及消费展会,international,Apple WWDC,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-15,8,非人物追踪项,8.3,文化与展会节点,国际科技及消费展会,international,Google I/O,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-16,8,非人物追踪项,8.3,文化与展会节点,国际文化及艺术活动,international,戛纳电影节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-17,8,非人物追踪项,8.3,文化与展会节点,国际文化及艺术活动,international,威尼斯电影节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-18,8,非人物追踪项,8.3,文化与展会节点,国际文化及艺术活动,international,柏林电影节,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-19,8,非人物追踪项,8.3,文化与展会节点,国际文化及艺术活动,international,巴塞尔艺术展,年度排期、开票、阵容、重要展品与发布,unverified
+8.3-20,8,非人物追踪项,8.3,文化与展会节点,国际文化及艺术活动,international,米兰设计周,年度排期、开票、阵容、重要展品与发布,unverified
